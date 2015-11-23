@@ -1,3 +1,3 @@
 Welcome to the ContinuesVoiceRecognition wiki!
 
-_# This is just a Test to check wiki capacities_
+> The defenition of Madness is doing the same thing and expect a different result> 
